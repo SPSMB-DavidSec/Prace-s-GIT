@@ -1,5 +1,5 @@
 prvni
-druhy
+------
 treti
-ctvrty
-paty
+Čtvrtý
+patý
